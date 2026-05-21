@@ -77,6 +77,4 @@ npm install @mui/icons-material
 ---
 
 
-## Author
 
-Mayur Patil
